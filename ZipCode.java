@@ -6,7 +6,7 @@ public class ZipCode {
     private String barCode;
 
     /**
-     * Inputs the zip code as an integer
+     * Inputs the zip code as an integer.
      * @param Zip
      */
     public ZipCode(int Zip) {
@@ -15,11 +15,11 @@ public class ZipCode {
         } if (Zip > 99999) {
             System.out.println("more than 5 digits.");
         }
-        this.Zip = Zip;
+        return this.Zip = Zip;
     }
 
     /**
-     * Inputs the zip code as a bar code string
+     * Inputs the zip code as a bar code string.
      * @param barCode
      */
     public ZipCode(String barCode) {
@@ -27,15 +27,13 @@ public class ZipCode {
             System.out.println("It should be 25 charcters long");
         }
 
-        this.barCode = barCode;
+        return this.barCode = barCode;
     }
 
     /**
-     * Turns the Zip code into a Bar code
-     * @param Zip
-     * @return
+     * Turns the Zip code into a Bar code.
      */
-    public String getBarCode(int Zip) {
+    public String GetBarCode() {
         String str1 = String.format("%5d", Zip);
         String str2 = "bar code is " ;
 
@@ -56,7 +54,12 @@ public class ZipCode {
             return str2;
         }
 
-        private
+        /**
+         * Turns the bar code into a zip code.
+         */
+        private int parseBarCode() {
+
+        }
 
 
     }
