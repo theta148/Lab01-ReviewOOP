@@ -31,7 +31,7 @@ public class ZipTestDemo {
         int zip_int = 0;
         for (int i = 0; i < 25; i++)
         {
-            // Make an aribrary 5-digit zip code integer, and use it
+            // Make an arbitrary 5-digit zip code integer, and use it
             // to construct a ZipCode
             int five_digit_zip = (zip_int * zip_int) % 100000;
             ZipCode z1 = new ZipCode(five_digit_zip);
